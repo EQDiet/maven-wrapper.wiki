@@ -139,7 +139,7 @@ To switch the version of Maven used to build a project you can initialize it
 using:
 
 ```bash
-mvn -N io.takari:maven:0.7.7:wrapper -Dmaven=3.5.4
+mvn -N io.takari:maven:0.7.7:wrapper -Dmaven=3.6.3
 ```
 
 which works for any version except snapshots. Once you have a wrapper you can
