@@ -2,7 +2,7 @@
 
 ## Why is this here in an open-source healthy diet app?
 
-This project is here because it's very useful to distribute our maven project, since it's a portable tool and very useful.
+This project is here because it's very useful to distribute our maven project, since it's a portable tool that downloads the maven compiler and executes it without needing to add it to the path.
 
 ## Ongoing Migration to Apache Maven
 
