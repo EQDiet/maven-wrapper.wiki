@@ -147,7 +147,7 @@ change its version by setting the `distributionUrl` in
 `.mvn/wrapper/maven-wrapper.properties`, e.g.
 
 ```bash
-distributionUrl=https://repo.maven.apache.org/maven2/org/apache/maven/apache-maven/3.5.4/apache-maven-3.5.4-bin.zip
+distributionUrl=https://repo.maven.apache.org/maven2/org/apache/maven/apache-maven/3.6.3/apache-maven-3.6.3-bin.zip
 ```
 
 ## Using Basic Authentication for Distribution Download
@@ -160,7 +160,7 @@ options:
     or
 
 2. add user and password to the distributionUrl like that:
-`distributionUrl=https://username:password@<yourserver>/maven2/org/apache/maven/apache-maven/3.2.1/apache-maven-3.2.1-bin.zip`
+`distributionUrl=https://username:password@<yourserver>/maven2/org/apache/maven/apache-maven/3.6.3/apache-maven-3.6.3-bin.zip`
 
 [1]: https://github.com/takari/takari-maven-plugin
 
