@@ -102,7 +102,7 @@ up. This is however not really tested by the committers.
 
 ## Changes
 
-Please check out the [changelog](./CHANGELOG.md) for more information about our
+Please check out the [changelog](./Changelog) for more information about our
 releases.
 
 ## Verbose Mode
