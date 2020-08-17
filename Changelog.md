@@ -197,4 +197,4 @@ See the commit [git commit history](https://github.com/takari/maven-wrapper/comm
 
 ## Version 0.1.5 and earlier
 
-See the commit [git commit history](https://github.com/takari/maven-wrapper/commits/master).# 
+See the commit [git commit history](https://github.com/takari/maven-wrapper/commits/master).
