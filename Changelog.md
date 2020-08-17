@@ -1,6 +1,6 @@
 # Changelog
 
-The [git commit history](https://github.com/takari/maven-wrapper/commits/master)
+The [git commit history](https://github.com/EQDiet/maven-wrapper/commits/master)
 is the detailed source of all changes. The following provides most information
 at an easier glance.
 
